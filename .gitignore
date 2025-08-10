@@ -1,0 +1,7 @@
+.aicore/config.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+*.log

@@ -1,0 +1,4 @@
+requests
+sap-ai-sdk-gen[all]
+langchain
+gen-ai-hub
